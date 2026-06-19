@@ -81,7 +81,7 @@ Computer Engineering Student
 
 Full Stack Developer
 
-GitHub: https://github.com/katariyajignesh266
+Live demo: https://katariyajignesh266.github.io/To-Do-List---Basic-project/
 
 ---
 
